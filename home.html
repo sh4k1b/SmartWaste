@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WasteSmart ♻️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <span>WasteSmart – Smart Waste Management</span>
+    <div class="user-info">
+      <span id="userName"></span> | Points: <span id="userPoints">0</span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2>♻️ Type a Product to Check Its Bin</h2>
+    <input type="text" id="barcode" placeholder="Enter product name" />
+    <button id="checkBtn">Check Disposal Bin</button>
+
+    <div class="result" id="resultBox"></div>
+
+    <div class="map">
+      <h3>Nearby Recycling Centers</h3>
+      <iframe
+        src="https://www.google.com/maps?q=recycling+centers+near+me&output=embed"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

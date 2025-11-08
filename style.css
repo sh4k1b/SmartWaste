@@ -1,0 +1,103 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+h2 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+input,
+button {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #43a047;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+.result {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #e8f5e9;
+  border-left: 4px solid #43a047;
+  display: none;
+  border-radius: 0.5rem;
+}
+
+.map {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+iframe {
+  border-radius: 1rem;
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+.user-info {
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.3rem 0.8rem;
+  border-radius: 1rem;
+}
+
+#logoutBtn {
+  background-color: #ef5350;
+  color: white;
+  border: none;
+  margin-left: 10px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#logoutBtn:hover {
+  background-color: #c62828;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #777;
+  text-align: center;
+}
